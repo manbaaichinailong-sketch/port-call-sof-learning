@@ -1,4 +1,8 @@
-# Port Call and SOF Learning Project
+# 船舶在港作业流程与延误案例分析（SOF）
+
+根据两份脱敏的事实记录表（Statement of Facts），按时间线梳理船舶抵港、靠泊、装卸和离港流程，对比正常作业与作业中断案例，识别等待和延误环节。
+
+**Port Call and SOF Learning Project**
 
 This repository documents my learning during a ship agency internship. It focuses on understanding vessel port calls through anonymized Statement of Facts (SOF) cases.
 
